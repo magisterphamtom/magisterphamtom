@@ -47,7 +47,7 @@ Meneur de jeu et streameur, je crée des **modules et des systèmes pour Foundry
 </tr>
 <tr>
 <td width="50%" align="center"><a href="https://github.com/magisterphamtom/coc7-tables-critiques"><img src="images/modules/coc7-tables-critiques.png" alt="Tables de critiques" width="100%"></a><br><sub>Une conséquence par compétence, tirée sur chaque critique et chaque maladresse · <a href="https://github.com/magisterphamtom/coc7-tables-critiques/releases/latest/download/module.json">manifeste</a></sub></td>
-<td width="50%" align="center"><img src="images/modules/regie-gardien.png" alt="Régie du Gardien" width="100%"><br><sub>Le conducteur de séance et les fils des investigateurs, sur un autre écran · dépôt privé</sub></td>
+<td width="50%" align="center"><a href="https://github.com/magisterphamtom/regie-gardien"><img src="images/modules/regie-gardien.png" alt="Régie du Gardien" width="100%"></a><br><sub>Le conducteur de séance et les fils des investigateurs, sur un autre écran · dépôt privé</sub></td>
 </tr>
 </table>
 
